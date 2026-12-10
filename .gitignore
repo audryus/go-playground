@@ -5,3 +5,4 @@ bin
 *.pdf
 *.trace
 *.db*
+pb_data

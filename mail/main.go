@@ -7,13 +7,13 @@ import (
 )
 
 func main() {
-	apiKey := "YOUR_API_KEY"
+	apiKey := ""
 
 	client := resend.NewClient(apiKey)
 
 	params := &resend.SendEmailRequest{
-		From:    "Name <noreply@example.com>",
-		To:      []string{"to@example.com"},
+		From:    "Name <homelab@mail>",
+		To:      []string{"a@b.c"},
 		Html:    "<strong>hello world</strong>",
 		Subject: "Hello from Golang",
 	}

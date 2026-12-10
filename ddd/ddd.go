@@ -8,5 +8,4 @@ func main() {
 	u := users.GetByID("teste")
 
 	u.Save()
-
 }
